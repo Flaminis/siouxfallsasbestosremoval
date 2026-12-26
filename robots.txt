@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://flaminis.github.io/siouxfallsasbestosremoval/sitemap.xml
